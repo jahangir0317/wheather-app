@@ -1,0 +1,123 @@
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* =========================
+   BODY STYLING
+========================= */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  transition: 0.5s;
+}
+
+
+/* =========================
+   MAIN APP CONTAINER
+========================= */
+.app {
+  text-align: center;
+  color: white;
+  width: 100%;
+  max-width: 380px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+h1 {
+  margin-bottom: 20px;
+}
+
+
+/* =========================
+   SEARCH BOX
+========================= */
+.search-box {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  outline: none;
+  border-radius: 8px 0 0 8px;
+}
+
+.search-box button {
+  padding: 12px;
+  border: none;
+  background: #222;
+  color: white;
+  cursor: pointer;
+  border-radius: 0 8px 8px 0;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #444;
+}
+
+
+/* =========================
+   WEATHER CARD
+========================= */
+.weather-card {
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 15px;
+  display: none;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.weather-card img {
+  width: 90px;
+}
+
+.weather-card h1 {
+  font-size: 55px;
+  margin: 10px 0;
+}
+
+
+/* =========================
+   DETAILS SECTION
+========================= */
+.details {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+
+/* =========================
+   LOADING TEXT
+========================= */
+.loading {
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+@media (max-width: 400px) {
+  .app {
+    padding: 10px;
+  }
+}
